@@ -1,0 +1,196 @@
+{
+  "id": "b",
+  "title": "Scenario B",
+  "client": {
+    "name": "Jonas Mikkelsen",
+    "background": "Jonas is 36 and works shifts at a clinic near Rigshospitalet. His eight-year-old son stays with him every other week.",
+    "workplace": "A clinic near Rigshospitalet in Copenhagen.",
+    "situation": "He needs a private home with a bedroom for himself and a separate bedroom for his son."
+  },
+  "budget": {
+    "maximum_monthly_housing_cost_dkk": 15000,
+    "cost_basis": "Compare monthly rent plus the listed estimated utilities, heating and water, and internet costs. One-time deposits and moving costs are not included."
+  },
+  "mandatory_requirements": {
+    "maximum_monthly_housing_cost_dkk": 15000,
+    "maximum_commute_minutes": 35,
+    "minimum_area_m2": 60,
+    "minimum_bedrooms": 2,
+    "private_rental_required": true,
+    "other": [
+      "The apartment must be a private rental with two separate bedrooms."
+    ]
+  },
+  "preferences": [
+    {
+      "id": "child_outdoors",
+      "name": "Easy access to outdoor play",
+      "importance": "high",
+      "detail": "Jonas would like his son to have a nearby place to play outside."
+    },
+    {
+      "id": "quiet",
+      "name": "Quiet at night",
+      "importance": "high",
+      "detail": "Because Jonas works shifts, he values a calm place to rest during the day and at night."
+    },
+    {
+      "id": "commute",
+      "name": "A reliable, manageable commute",
+      "importance": "medium",
+      "detail": "He values a practical journey to the clinic, including on early shifts."
+    },
+    {
+      "id": "balcony",
+      "name": "Private outdoor space",
+      "importance": "low",
+      "detail": "A balcony or private outdoor area would be useful but is not essential."
+    }
+  ],
+  "apartments": [
+    {
+      "id": "apartment_a",
+      "name": "The Orestad Family Flat",
+      "area": "Orestad",
+      "rental_type": "private",
+      "rent_monthly_dkk": 13100,
+      "additional_monthly_costs_dkk": {
+        "utilities": 650,
+        "heating_and_water": 400,
+        "internet": 150
+      },
+      "commute": {
+        "minutes": 28,
+        "mode": "Metro and walking",
+        "description": "Scenario estimate for a weekday journey to the clinic near Rigshospitalet."
+      },
+      "size_m2": 63,
+      "bedrooms": 2,
+      "layout": "Two separate bedrooms, an open kitchen and living area, and a small entrance hall.",
+      "floor": "Third floor of a newer building; lift available.",
+      "amenities": [
+        "Balcony facing a shared courtyard",
+        "Secure bicycle room",
+        "Shared children's play area"
+      ],
+      "advantages": [
+        "Within all stated mandatory limits.",
+        "The shared play area and bicycle room are convenient for family life.",
+        "The lift and metro connection make daily access practical."
+      ],
+      "disadvantages": [
+        "The smaller bedroom has limited space for a desk.",
+        "The shared courtyard can be busy on weekend afternoons.",
+        "It is more expensive than the Bronshoj option."
+      ]
+    },
+    {
+      "id": "apartment_b",
+      "name": "The Bronshoj Garden Home",
+      "area": "Bronshoj",
+      "rental_type": "private",
+      "rent_monthly_dkk": 12050,
+      "additional_monthly_costs_dkk": {
+        "utilities": 500,
+        "heating_and_water": 250,
+        "internet": 100
+      },
+      "commute": {
+        "minutes": 42,
+        "mode": "Bus and train",
+        "description": "Scenario estimate for a weekday journey to the clinic near Rigshospitalet."
+      },
+      "size_m2": 72,
+      "bedrooms": 2,
+      "layout": "Two separate bedrooms, a large living room, and a separate kitchen.",
+      "floor": "Ground floor.",
+      "amenities": [
+        "Access to a shared garden",
+        "Bicycle parking",
+        "Shared laundry room"
+      ],
+      "advantages": [
+        "Lowest total monthly cost among the four options.",
+        "Largest apartment in this scenario, with the most flexible living space.",
+        "The shared garden offers nearby outdoor space."
+      ],
+      "disadvantages": [
+        "The estimated commute exceeds Jonas's 35-minute mandatory limit.",
+        "The longer journey may be inconvenient for early shifts.",
+        "There is no lift, although the apartment is on the ground floor."
+      ]
+    },
+    {
+      "id": "apartment_c",
+      "name": "The Norrebro City Apartment",
+      "area": "Norrebro",
+      "rental_type": "private",
+      "rent_monthly_dkk": 14050,
+      "additional_monthly_costs_dkk": {
+        "utilities": 500,
+        "heating_and_water": 200,
+        "internet": 100
+      },
+      "commute": {
+        "minutes": 19,
+        "mode": "Bus and walking",
+        "description": "Scenario estimate for a weekday journey to the clinic near Rigshospitalet."
+      },
+      "size_m2": 61,
+      "bedrooms": 2,
+      "layout": "Two bedrooms, a bright living room, and an open kitchen.",
+      "floor": "Fourth floor of a six-storey building; lift available.",
+      "amenities": [
+        "Small street-facing balcony",
+        "Shared laundry room",
+        "Grocery shops nearby"
+      ],
+      "advantages": [
+        "Shortest estimated commute among the four options.",
+        "The lift and nearby shops are convenient for daily routines.",
+        "The living room has large windows."
+      ],
+      "disadvantages": [
+        "Highest total monthly cost among the four options.",
+        "The smaller bedroom and storage space are limited.",
+        "The street-facing rooms can be noisy, and there is no nearby play area listed."
+      ]
+    },
+    {
+      "id": "apartment_d",
+      "name": "The Vanlose Garden Flat",
+      "area": "Vanlose",
+      "rental_type": "private",
+      "rent_monthly_dkk": 13300,
+      "additional_monthly_costs_dkk": {
+        "utilities": 650,
+        "heating_and_water": 300,
+        "internet": 150
+      },
+      "commute": {
+        "minutes": 34,
+        "mode": "Metro and a short walk",
+        "description": "Scenario estimate for a weekday journey to the clinic near Rigshospitalet."
+      },
+      "size_m2": 60,
+      "bedrooms": 2,
+      "layout": "Two separate bedrooms, a compact living room, and a separate kitchen.",
+      "floor": "Ground floor.",
+      "amenities": [
+        "Small private terrace facing a shared walkway",
+        "Shared green space with a small play area nearby",
+        "Bicycle storage"
+      ],
+      "advantages": [
+        "Within all stated mandatory limits.",
+        "The nearby green space and play area support outdoor time with Jonas's son.",
+        "The separate kitchen may help keep the living space calm."
+      ],
+      "disadvantages": [
+        "The commute is close to Jonas's 35-minute maximum.",
+        "The terrace faces a shared walkway and has limited privacy.",
+        "The ground-floor rooms receive less daylight than the Norrebro option."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "a",
+  "title": "Scenario A",
+  "client": {
+    "name": "Sofie Nielsen",
+    "background": "Sofie is 31 and is moving from a shared flat into her first apartment on her own. She works in an office near Nørreport and usually goes in three days each week.",
+    "workplace": "An office near Nørreport Station in Copenhagen.",
+    "situation": "She lives alone and sometimes has her sister stay over, but does not require a second bedroom."
+  },
+  "budget": {
+    "maximum_monthly_housing_cost_dkk": 12000,
+    "cost_basis": "Compare monthly rent plus the listed estimated utilities, heating and water, and internet costs. One-time deposits and moving costs are not included."
+  },
+  "mandatory_requirements": {
+    "maximum_monthly_housing_cost_dkk": 12000,
+    "maximum_commute_minutes": 35,
+    "minimum_area_m2": 45,
+    "minimum_bedrooms": 1,
+    "private_rental_required": true,
+    "other": [
+      "The apartment must be a private rental, not a room in shared housing."
+    ]
+  },
+  "preferences": [
+    {
+      "id": "quiet",
+      "name": "Quiet at home",
+      "importance": "high",
+      "detail": "Sofie values a calm home for reading and relaxing after work."
+    },
+    {
+      "id": "daylight",
+      "name": "Natural daylight",
+      "importance": "high",
+      "detail": "Bright rooms are important to her, especially in the living area."
+    },
+    {
+      "id": "balcony",
+      "name": "Private outdoor space",
+      "importance": "medium",
+      "detail": "A balcony or patio would be welcome, but is not essential."
+    },
+    {
+      "id": "guest_space",
+      "name": "Space for an occasional guest",
+      "importance": "low",
+      "detail": "She would like enough living-room space for her sister to stay occasionally."
+    }
+  ],
+  "apartments": [
+    {
+      "id": "apartment_a",
+      "name": "The Frederiksberg Courtyard Flat",
+      "area": "Frederiksberg",
+      "rental_type": "private",
+      "rent_monthly_dkk": 10300,
+      "additional_monthly_costs_dkk": {
+        "utilities": 450,
+        "heating_and_water": 380,
+        "internet": 120
+      },
+      "commute": {
+        "minutes": 24,
+        "mode": "Metro and a short walk",
+        "description": "Scenario estimate for a weekday journey to the office near Nørreport."
+      },
+      "size_m2": 50,
+      "bedrooms": 1,
+      "layout": "A separate bedroom, a compact living room, and a small kitchen.",
+      "floor": "Second floor of a five-storey building; lift available.",
+      "amenities": [
+        "Small west-facing balcony",
+        "Shared planted courtyard",
+        "Shared laundry room"
+      ],
+      "advantages": [
+        "Within all stated mandatory limits.",
+        "The courtyard-facing rooms are described as quiet.",
+        "The private balcony and shared courtyard provide outdoor space."
+      ],
+      "disadvantages": [
+        "It is more expensive than the Valby option.",
+        "The living room and storage are compact.",
+        "The west-facing balcony receives most of its direct light later in the day."
+      ]
+    },
+    {
+      "id": "apartment_b",
+      "name": "The Valby Garden Apartment",
+      "area": "Valby",
+      "rental_type": "private",
+      "rent_monthly_dkk": 9600,
+      "additional_monthly_costs_dkk": {
+        "utilities": 450,
+        "heating_and_water": 250,
+        "internet": 100
+      },
+      "commute": {
+        "minutes": 39,
+        "mode": "Train and a short walk",
+        "description": "Scenario estimate for a weekday journey to the office near Nørreport."
+      },
+      "size_m2": 64,
+      "bedrooms": 1,
+      "layout": "A separate bedroom and a larger living and dining room.",
+      "floor": "Ground floor.",
+      "amenities": [
+        "Balcony facing a shared garden",
+        "Bicycle parking",
+        "Shared laundry room"
+      ],
+      "advantages": [
+        "Lowest total monthly cost among the four options.",
+        "Largest apartment in this scenario, with more room for a guest.",
+        "The shared garden and balcony offer outdoor space."
+      ],
+      "disadvantages": [
+        "The estimated commute exceeds Sofie's 35-minute mandatory limit.",
+        "The ground-floor balcony faces the shared garden, so it is less private.",
+        "The longer journey leaves less flexibility on office days."
+      ]
+    },
+    {
+      "id": "apartment_c",
+      "name": "The Nørrebro Bright Flat",
+      "area": "Nørrebro",
+      "rental_type": "private",
+      "rent_monthly_dkk": 10750,
+      "additional_monthly_costs_dkk": {
+        "utilities": 450,
+        "heating_and_water": 280,
+        "internet": 120
+      },
+      "commute": {
+        "minutes": 17,
+        "mode": "Metro and walking",
+        "description": "Scenario estimate for a weekday journey to the office near Nørreport."
+      },
+      "size_m2": 47,
+      "bedrooms": 1,
+      "layout": "A separate bedroom and a bright, open living and kitchen area.",
+      "floor": "Fourth floor; no lift.",
+      "amenities": [
+        "Large east-facing windows",
+        "Shared laundry room",
+        "Secure bicycle storage"
+      ],
+      "advantages": [
+        "Shortest estimated commute among the four options.",
+        "Large windows bring morning daylight into the living area.",
+        "Within the stated cost, commute, and space limits."
+      ],
+      "disadvantages": [
+        "Highest total monthly cost among the four options.",
+        "The apartment faces a lively street and can be noisy in the evening.",
+        "There is no private outdoor space or lift."
+      ]
+    },
+    {
+      "id": "apartment_d",
+      "name": "The Amager Patio Flat",
+      "area": "Amager",
+      "rental_type": "private",
+      "rent_monthly_dkk": 10050,
+      "additional_monthly_costs_dkk": {
+        "utilities": 500,
+        "heating_and_water": 280,
+        "internet": 120
+      },
+      "commute": {
+        "minutes": 32,
+        "mode": "Metro and a short walk",
+        "description": "Scenario estimate for a weekday journey to the office near Nørreport."
+      },
+      "size_m2": 54,
+      "bedrooms": 1,
+      "layout": "A separate bedroom, a practical kitchen, and a medium-sized living room.",
+      "floor": "Ground floor.",
+      "amenities": [
+        "Small private patio beside a shared walkway",
+        "Bicycle storage",
+        "Shared laundry room"
+      ],
+      "advantages": [
+        "Within all stated mandatory limits.",
+        "Offers more indoor space than the Frederiksberg and Nørrebro options.",
+        "The patio and bicycle storage are convenient everyday amenities."
+      ],
+      "disadvantages": [
+        "The patio faces a shared walkway and offers limited privacy.",
+        "The ground-floor living room receives less daylight than the Nørrebro option.",
+        "The commute is close to Sofie's maximum."
+      ]
+    }
+  ]
+}

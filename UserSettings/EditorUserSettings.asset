@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!162 &1
+EditorUserSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 4
+  m_ConfigSettings:
+    About.LastSeenVersion:
+      value: 51010d
+      flags: 0
+    RecentlyUsedSceneGuid-0:
+      value: 5a08575f5207595a0f5d59741173094444164f7d7d2a23317c7a4465bbe1646d
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 5453070455515e5955565874447b0e1517431a7d2a7c20342e7d4a37b0e46339
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 01575150520c5d09095b0a2014770c4344164f722e7e7e657a2c1f6ae6e2656b
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 545551070003515d540c0f7244775a11461541797d2b7236782f4e63b5e6376a
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 0701065007500d0f085b0d7741775b45444e192e742d27682f7c4b36b3b6323d
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 50030c5051025a5a5b0a5d2012775e484e4f1a737a7a7263782b4431b2e66761
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 5755020306005f02580b097244770a46104e41787e7873317c2d496ab6b5606e
+      flags: 0
+    RecentlyUsedSceneGuid-7:
+      value: 0054035701010a0b595d0f7b46770d144e4e192c7a2c75347d2a186bb1e2363c
+      flags: 0
+    RecentlyUsedSceneGuid-8:
+      value: 070456510153085f5f5e097412770b44104e1b2b7a2d74337a284b6ab6b3603c
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 00050d57000d5e0d0958087644700d49144e4f2c7b7f20662e7d4563b1b3356a
+      flags: 0
+    StatusMenu.HasShown:
+      value: 17434103
+      flags: 0
+    vcSharedLogLevel:
+      value: 0d5e400f0650
+      flags: 0
+  m_VCAutomaticAdd: 1
+  m_VCDebugCom: 0
+  m_VCDebugCmd: 0
+  m_VCDebugOut: 0
+  m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 2
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
+  m_VCShowFailedCheckout: 1
+  m_VCOverwriteFailedCheckoutAssets: 1
+  m_VCProjectOverlayIcons: 1
+  m_VCHierarchyOverlayIcons: 1
+  m_VCOtherOverlayIcons: 1
+  m_VCAllowAsyncUpdate: 1
+  m_VCScanLocalPackagesOnConnect: 1
+  m_ArtifactGarbageCollection: 1
+  m_CompressAssetsOnImport: 1
